@@ -1,0 +1,16 @@
+Farhan Sheikh
+Backend Developer
+
+Summary:
+Backend developer with 2 years of experience building Python APIs for e-commerce platforms.
+
+Experience:
+- Backend Developer, ShopEase (2022 - Present)
+  Built REST APIs using Django and MySQL.
+  Deployed services on AWS EC2 and set up basic CI/CD with GitHub Actions.
+  Wrote unit tests using pytest.
+
+Education:
+B.Sc in Computer Science, Delhi University (2018 - 2021)
+
+Skills: Python, Django, MySQL, AWS, GitHub Actions, pytest, Git

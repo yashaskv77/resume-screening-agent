@@ -1,0 +1,15 @@
+Sneha Kulkarni
+Junior Python Developer
+
+Summary:
+Recent graduate with 1 year of internship experience in Python web development.
+
+Experience:
+- Intern, WebNest Solutions (2023 - 2024)
+  Assisted in building small Flask APIs and wrote basic SQL queries.
+  Learned Git and participated in a small team code review process.
+
+Education:
+B.Tech in Computer Science, RV College of Engineering (2019 - 2023)
+
+Skills: Python, Flask, SQL, Git, basic HTML/CSS

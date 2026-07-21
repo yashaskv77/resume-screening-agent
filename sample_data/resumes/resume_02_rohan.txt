@@ -1,0 +1,15 @@
+Rohan Mehta
+Frontend Developer
+
+Summary:
+Frontend developer with 5 years of experience building responsive web applications using React and TypeScript.
+
+Experience:
+- Frontend Engineer, PixelWorks (2019 - Present)
+  Built customer-facing dashboards using React, Redux, and TypeScript.
+  Collaborated with backend teams consuming REST APIs.
+
+Education:
+B.Sc in Information Technology, Mumbai University (2015 - 2019)
+
+Skills: JavaScript, TypeScript, React, Redux, CSS, HTML, Figma

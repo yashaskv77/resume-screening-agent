@@ -1,0 +1,15 @@
+Divya Menon
+QA Automation Engineer
+
+Summary:
+QA engineer with 4 years of experience in automated testing frameworks for web applications.
+
+Experience:
+- QA Automation Engineer, TestPro Labs (2020 - Present)
+  Wrote automated test suites using Selenium and pytest.
+  Worked closely with backend Python teams to validate REST APIs.
+
+Education:
+B.E. in Computer Science, Anna University (2016 - 2020)
+
+Skills: Python, pytest, Selenium, REST API Testing, SQL, Git

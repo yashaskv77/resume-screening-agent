@@ -1,0 +1,19 @@
+Priya Nair
+Python Backend Developer
+
+Summary:
+Backend developer with 3 years of professional Python experience, specializing in REST API design and SQL databases.
+
+Experience:
+- Software Engineer, Quanta Systems (2022 - Present)
+  Designed REST APIs using Django REST Framework backed by PostgreSQL.
+  Used Docker for containerization and deployed to AWS EC2.
+  Participated in code reviews and wrote automated tests using pytest.
+
+- Associate Developer, BrightCode (2021 - 2022)
+  Maintained internal Python scripts and MySQL reporting queries.
+
+Education:
+B.E. in Computer Engineering, Pune Institute of Technology (2017 - 2021)
+
+Skills: Python, Django, Django REST Framework, PostgreSQL, MySQL, Docker, AWS, Git, pytest, CI/CD

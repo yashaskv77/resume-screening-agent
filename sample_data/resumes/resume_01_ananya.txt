@@ -1,0 +1,20 @@
+Ananya Rao
+Backend Software Engineer
+
+Summary:
+Backend engineer with 4 years of experience building REST APIs in Python using Flask and Django. 
+Strong background in PostgreSQL, Git-based workflows, and CI/CD pipelines using GitHub Actions.
+
+Experience:
+- Backend Engineer, FinLedger Technologies (2021 - Present)
+  Built and maintained REST APIs serving 2M+ requests/day using Flask and PostgreSQL.
+  Set up CI/CD pipelines with GitHub Actions and deployed services to AWS EC2 and Lambda.
+  Wrote unit and integration tests with pytest, maintaining 90% coverage.
+
+- Junior Developer, CodeSprint Labs (2020 - 2021)
+  Developed internal tools in Python and worked with MySQL databases.
+
+Education:
+B.Tech in Computer Science, VNIT Nagpur (2016 - 2020)
+
+Skills: Python, Flask, Django, PostgreSQL, MySQL, Git, CI/CD, AWS, Docker, pytest

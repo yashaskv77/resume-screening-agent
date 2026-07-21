@@ -1,0 +1,22 @@
+Job Title: Backend Python Developer
+
+We are looking for a Backend Python Developer to join our growing engineering team.
+
+Responsibilities:
+- Design and build REST APIs using Python (Flask or Django)
+- Work with relational databases (PostgreSQL or MySQL)
+- Write clean, tested code and participate in code reviews
+- Collaborate with frontend engineers and product managers
+- Deploy and monitor services on AWS
+
+Required Skills:
+- 3+ years of professional Python development experience
+- Strong understanding of REST API design
+- Experience with SQL databases
+- Familiarity with Git and CI/CD pipelines
+- Bachelor's degree in Computer Science or related field (or equivalent experience)
+
+Nice to Have:
+- Experience with Docker and Kubernetes
+- Exposure to AWS (EC2, S3, Lambda)
+- Experience with automated testing (pytest)

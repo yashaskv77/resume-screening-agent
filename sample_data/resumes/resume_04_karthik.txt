@@ -1,0 +1,15 @@
+Karthik Subramanian
+Data Scientist
+
+Summary:
+Data scientist with 4 years of experience building machine learning models for churn prediction and recommendation systems.
+
+Experience:
+- Data Scientist, RetailIQ Analytics (2020 - Present)
+  Built ML models using Python, scikit-learn, and pandas.
+  Used SQL for data extraction and Tableau for reporting.
+
+Education:
+M.Sc in Statistics, ISI Kolkata (2018 - 2020)
+
+Skills: Python, pandas, scikit-learn, SQL, Tableau, NumPy, Jupyter

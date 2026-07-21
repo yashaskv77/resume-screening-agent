@@ -1,0 +1,16 @@
+Vikram Chauhan
+Full Stack Developer
+
+Summary:
+Full stack developer with 3.5 years of experience across Python backends and React frontends.
+
+Experience:
+- Full Stack Developer, Nimbus Apps (2021 - Present)
+  Built REST APIs with Flask and PostgreSQL, and frontend interfaces with React.
+  Used Git for version control and Docker for local development environments.
+  Wrote pytest test suites for backend services.
+
+Education:
+B.Tech in Information Technology, NIT Surat (2017 - 2021)
+
+Skills: Python, Flask, PostgreSQL, React, JavaScript, Docker, Git, pytest

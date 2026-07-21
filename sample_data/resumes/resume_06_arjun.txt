@@ -1,0 +1,19 @@
+Arjun Desai
+Senior Backend Engineer
+
+Summary:
+Senior backend engineer with 7 years of experience architecting scalable Python services and leading small engineering teams.
+
+Experience:
+- Lead Backend Engineer, CloudNova Inc. (2019 - Present)
+  Architected microservices using Django and Flask, backed by PostgreSQL and Redis.
+  Managed Kubernetes deployments on AWS EKS, implemented CI/CD with Jenkins.
+  Mentored junior engineers and led code review processes.
+
+- Backend Developer, DataForge (2016 - 2019)
+  Built REST APIs and integrated third-party payment gateways.
+
+Education:
+B.Tech in Computer Science, IIT Roorkee (2012 - 2016)
+
+Skills: Python, Django, Flask, PostgreSQL, Redis, Docker, Kubernetes, AWS, Jenkins, CI/CD, pytest, System Design
